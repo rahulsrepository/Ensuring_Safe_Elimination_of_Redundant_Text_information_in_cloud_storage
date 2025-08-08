@@ -1,0 +1,7 @@
+
+DEDUCT A Secure Deduplication of Textual Data in Cloud Environments
+
+IEEE Transaction Access on Cloud Computing,Volume:12,Issue Date:24.May.2024
+
+
+deduct
